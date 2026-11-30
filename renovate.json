@@ -1,0 +1,13 @@
+{
+  "osvVulnerabilityAlerts": true,
+  "osvVulnerabilityMinimumSeverity": "high",
+  "vulnerabilityAlerts": {
+    "enabled": true
+  },
+  "packageRules": [
+    {
+      "matchPackageNames": ["lodash"],
+      "enabled": false
+    }
+  ]
+}
