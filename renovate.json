@@ -1,6 +1,6 @@
 {
   "osvVulnerabilityAlerts": true,
-  "osvVulnerabilityMinimumSeverity": "high",
+  "osvVulnerabilitySeverities": ["high", "critical"],
   "vulnerabilityAlerts": {
     "enabled": true
   },
